@@ -1,0 +1,121 @@
+/* ===== Water Consumption Management System - custom styles ===== */
+/* Palette: Blue #0077B6 | Light blue #00B4D8 | Light cyan #E0F7FA | White */
+
+/* Hide the default Streamlit footer */
+footer {visibility: hidden;}
+
+/* Page spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1300px;
+}
+
+/* ---------- Page header banner ---------- */
+.page-header {
+    background: linear-gradient(120deg, #0077B6 0%, #00B4D8 100%);
+    padding: 1.5rem 2rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 6px 18px rgba(0, 119, 182, 0.25);
+}
+.page-header h1 {
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+.page-header p {
+    color: #E0F7FA;
+    margin: 0.3rem 0 0 0;
+    font-size: 1rem;
+}
+
+/* ---------- Metric cards ---------- */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #CDEFF5;
+    border-left: 6px solid #0077B6;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 3px 10px rgba(0, 119, 182, 0.10);
+}
+[data-testid="stMetricLabel"] {
+    color: #4A7A8C;
+    font-weight: 600;
+}
+[data-testid="stMetricValue"] {
+    color: #0077B6;
+    font-weight: 700;
+}
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #E0F7FA 0%, #FFFFFF 100%);
+    border-right: 1px solid #CDEFF5;
+}
+.sidebar-brand {
+    text-align: center;
+    padding: 0.5rem 0 1rem 0;
+}
+.sidebar-brand .logo {
+    font-size: 3rem;
+    line-height: 1;
+}
+.sidebar-brand .title {
+    color: #0077B6;
+    font-weight: 700;
+    font-size: 1.15rem;
+    margin-top: 0.3rem;
+}
+.sidebar-brand .subtitle {
+    color: #4A7A8C;
+    font-size: 0.8rem;
+}
+
+/* ---------- Forms ---------- */
+[data-testid="stForm"] {
+    background-color: #FFFFFF;
+    border: 1px solid #CDEFF5;
+    border-radius: 14px;
+    padding: 1.2rem 1.5rem;
+    box-shadow: 0 3px 10px rgba(0, 119, 182, 0.08);
+}
+
+/* ---------- Buttons ---------- */
+.stButton > button,
+[data-testid="stFormSubmitButton"] > button,
+.stDownloadButton > button {
+    border-radius: 10px;
+    border: 1px solid #0077B6;
+    font-weight: 600;
+}
+.stButton > button:hover,
+[data-testid="stFormSubmitButton"] > button:hover,
+.stDownloadButton > button:hover {
+    background-color: #0077B6;
+    color: #FFFFFF;
+    border-color: #0077B6;
+}
+
+/* ---------- Tables ---------- */
+[data-testid="stDataFrame"] {
+    border: 1px solid #CDEFF5;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ---------- Small helper boxes ---------- */
+.info-card {
+    background-color: #FFFFFF;
+    border: 1px solid #CDEFF5;
+    border-radius: 14px;
+    padding: 1rem 1.3rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 3px 10px rgba(0, 119, 182, 0.08);
+}
+.info-card h4 {
+    color: #0077B6;
+    margin-top: 0;
+}
